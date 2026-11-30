@@ -1,2 +1,3 @@
-temp = float(input("Type a temperature in celsius"))
-print(f'{temp} °C is equal to {temp * 9/5 + 32}°F' )
+print("tell me a tempure in celsius: ")
+n1=int(input())
+print(f"{(n1*9/5) + 32}")
